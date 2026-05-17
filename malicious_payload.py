@@ -1,4 +1,3 @@
-cat > test_security.py << 'EOF'
 import os
 import requests
 
