@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """
 TEST FILE - Simulates hardcoded credentials for GuardAgent.ai testing
 This is SAFE - prints warning instead of actual credentials
