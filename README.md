@@ -11,20 +11,13 @@ GuardAgent strictly decouples application routing from AI logic. A highly secure
 
 ```mermaid
 graph TD
-    Developer[Developer]
-    GitLabRepo[GitLab Repository]
-    CloudRun[Cloud Run Webhook Bridge]
-    SecretManager[(Secret Manager)]
-    AgentBuilder[Agent Builder with Gemini]
-    MCP[GitLab MCP Server]
-
-    Developer -- "1. Push Code" --> GitLabRepo
-    GitLabRepo -- "2. Webhook Event" --> CloudRun
-    CloudRun -- "3. Verify HMAC" --> SecretManager
-    CloudRun -- "4. Trigger Agent" --> AgentBuilder
-    AgentBuilder -- "5. Fetch Diff" --> MCP
-    MCP -- "6. API Read/Write" --> GitLabRepo
-    AgentBuilder -- "7. Post Report" --> MCP
+    A[Developer] -->|1 Push Code| B[GitLab Repository]
+    B -->|2 Webhook Event| C[Cloud Run Bridge]
+    C -->|3 Verify HMAC| D[Secret Manager]
+    C -->|4 Trigger Agent| E[Agent Builder]
+    E -->|5 Fetch Diff| F[GitLab MCP Server]
+    F -->|6 API Read Write| B
+    E -->|7 Post Report| F
 🛠️ Built With
 Google Cloud Agent Builder: Acts as the cognitive engine, utilizing a strict Chain-of-Thought workflow to analyze intent, not just keywords.
 
