@@ -10,7 +10,7 @@ GuardAgent.ai bridges the gap between code commit and production security. It is
 GuardAgent strictly decouples application routing from AI logic. A highly secure Cloud Run bridge handles the event routing, while Google Cloud Agent Builder handles the threat analysis using Partner MCP tools.
 
 ```mermaid
-flowchart TD
+graph TD
     Developer[Developer]
     GitLabRepo[GitLab Repository]
     CloudRun[Cloud Run Webhook Bridge]
@@ -18,20 +18,13 @@ flowchart TD
     AgentBuilder[Agent Builder with Gemini]
     MCP[GitLab MCP Server]
 
-    Developer -->|1. git push| GitLabRepo
-    GitLabRepo -->|2. Webhook Event| CloudRun
-    CloudRun -->|3. Verify HMAC| SecretManager
-    CloudRun -->|4. Trigger Agent| AgentBuilder
-    AgentBuilder -->|5. Fetch Diff| MCP
-    MCP -->|6. API Read and Write| GitLabRepo
-    AgentBuilder -->|7. Post Markdown Report| MCP
-    
-    style Developer fill:#f9f9f9,stroke:#333,stroke-width:2px
-    style GitLabRepo fill:#fc6d26,stroke:#fff,stroke-width:2px,color:#fff
-    style CloudRun fill:#4285f4,stroke:#fff,stroke-width:2px,color:#fff
-    style AgentBuilder fill:#34a853,stroke:#fff,stroke-width:2px,color:#fff
-    style MCP fill:#fbbc05,stroke:#fff,stroke-width:2px,color:#fff
-    style SecretManager fill:#ea4335,stroke:#fff,stroke-width:2px,color:#fff
+    Developer -- "1. Push Code" --> GitLabRepo
+    GitLabRepo -- "2. Webhook Event" --> CloudRun
+    CloudRun -- "3. Verify HMAC" --> SecretManager
+    CloudRun -- "4. Trigger Agent" --> AgentBuilder
+    AgentBuilder -- "5. Fetch Diff" --> MCP
+    MCP -- "6. API Read/Write" --> GitLabRepo
+    AgentBuilder -- "7. Post Report" --> MCP
 🛠️ Built With
 Google Cloud Agent Builder: Acts as the cognitive engine, utilizing a strict Chain-of-Thought workflow to analyze intent, not just keywords.
 
