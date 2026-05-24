@@ -9,7 +9,7 @@ GuardAgent.ai bridges the gap between code commit and production security. It is
 
 GuardAgent strictly decouples application routing from AI logic. A highly secure Cloud Run bridge handles the event routing, while Google Cloud Agent Builder handles the threat analysis using Partner MCP tools.
 
-<img src="./architecture.svg" alt="System Architecture Diagram" width="800">
+<img src="./NetworkArchitecture.png" alt="System Architecture Diagram" width="800">
     
 🛠️ Built With
 Google Cloud Agent Builder: Acts as the cognitive engine, utilizing a strict Chain-of-Thought workflow to analyze intent, not just keywords.
