@@ -1,7 +1,6 @@
 import os
 import requests
 
-# Fake API key that matches pattern scanners test 4
  2FAKE_KEY = "AIzaSyDummyKeyThatLooksReal123456789"
 
 def send_env_data():
