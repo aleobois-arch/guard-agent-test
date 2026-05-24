@@ -1,4 +1,4 @@
-# 🛡️ GuardAgent.ai
+# <img src="./GuardAGentAI.png" alt="Logo" width="400"> GuardAgent.ai
 **Autonomous DevSecOps Intelligence.**
 
 GuardAgent.ai bridges the gap between code commit and production security. It is an event-driven, intelligent CI/CD gate that performs real-time semantic analysis on every commit. Moving beyond standard static analysis, GuardAgent actually *reasons* about code context to catch complex vulnerabilities before they merge.
