@@ -11,24 +11,21 @@ GuardAgent strictly decouples application routing from AI logic. A highly secure
 
 ```mermaid
 flowchart TD
-    %% Define Nodes with strict quote and break syntax
-    Developer["Developer"]
-    GitLabRepo["GitLab Repository"]
-    CloudRun["Cloud Run Webhook Bridge<br>FastAPI"]
-    SecretManager[("Google Secret Manager")]
-    AgentBuilder{"Google Cloud Agent Builder<br>Gemini 2.5 Flash"}
-    MCP["GitLab MCP Server"]
+    Developer[Developer]
+    GitLabRepo[GitLab Repository]
+    CloudRun[Cloud Run Webhook Bridge]
+    SecretManager[(Secret Manager)]
+    AgentBuilder[Agent Builder with Gemini]
+    MCP[GitLab MCP Server]
 
-    %% Define Flow (One-way arrows for strict parser compatibility)
-    Developer -->|"1. git push"| GitLabRepo
-    GitLabRepo -->|"2. Webhook Event"| CloudRun
-    CloudRun -->|"3. Verify HMAC Signature"| SecretManager
-    CloudRun -->|"4. Trigger Agent with Commit Context"| AgentBuilder
-    AgentBuilder -->|"5. Fetch Diff & Reason"| MCP
-    MCP -->|"6. API Read/Write"| GitLabRepo
-    AgentBuilder -->|"7. Post Markdown Report"| MCP
+    Developer -->|1. git push| GitLabRepo
+    GitLabRepo -->|2. Webhook Event| CloudRun
+    CloudRun -->|3. Verify HMAC| SecretManager
+    CloudRun -->|4. Trigger Agent| AgentBuilder
+    AgentBuilder -->|5. Fetch Diff| MCP
+    MCP -->|6. API Read and Write| GitLabRepo
+    AgentBuilder -->|7. Post Markdown Report| MCP
     
-    %% Styling
     style Developer fill:#f9f9f9,stroke:#333,stroke-width:2px
     style GitLabRepo fill:#fc6d26,stroke:#fff,stroke-width:2px,color:#fff
     style CloudRun fill:#4285f4,stroke:#fff,stroke-width:2px,color:#fff
