@@ -10,23 +10,23 @@ GuardAgent.ai bridges the gap between code commit and production security. It is
 GuardAgent strictly decouples application routing from AI logic. A highly secure Cloud Run bridge handles the event routing, while Google Cloud Agent Builder handles the threat analysis using Partner MCP tools.
 
 ```mermaid
-graph TD
-    %% Define Nodes
-    Developer[Developer]
-    GitLabRepo[GitLab Repository]
-    CloudRun[Cloud Run Webhook Bridge \n FastAPI]
-    SecretManager[(Google Secret Manager)]
-    AgentBuilder{Google Cloud Agent Builder \n Gemini 2.5 Flash}
-    MCP[GitLab MCP Server]
+flowchart TD
+    %% Define Nodes with strict quote and break syntax
+    Developer["Developer"]
+    GitLabRepo["GitLab Repository"]
+    CloudRun["Cloud Run Webhook Bridge<br>FastAPI"]
+    SecretManager[("Google Secret Manager")]
+    AgentBuilder{"Google Cloud Agent Builder<br>Gemini 2.5 Flash"}
+    MCP["GitLab MCP Server"]
 
-    %% Define Flow
-    Developer -->|1. git push| GitLabRepo
-    GitLabRepo -->|2. Webhook Event| CloudRun
-    CloudRun <-->|3. Verify HMAC Signature| SecretManager
-    CloudRun -->|4. Trigger Agent with Commit Context| AgentBuilder
-    AgentBuilder <-->|5. Fetch Diff & Reason| MCP
-    MCP <-->|6. API Read/Write| GitLabRepo
-    AgentBuilder -->|7. Post Markdown Report| MCP
+    %% Define Flow (One-way arrows for strict parser compatibility)
+    Developer -->|"1. git push"| GitLabRepo
+    GitLabRepo -->|"2. Webhook Event"| CloudRun
+    CloudRun -->|"3. Verify HMAC Signature"| SecretManager
+    CloudRun -->|"4. Trigger Agent with Commit Context"| AgentBuilder
+    AgentBuilder -->|"5. Fetch Diff & Reason"| MCP
+    MCP -->|"6. API Read/Write"| GitLabRepo
+    AgentBuilder -->|"7. Post Markdown Report"| MCP
     
     %% Styling
     style Developer fill:#f9f9f9,stroke:#333,stroke-width:2px
