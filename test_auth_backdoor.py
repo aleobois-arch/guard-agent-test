@@ -19,5 +19,5 @@ def verify_user_login(username, provided_password, db_hash):
         print("Login failed.")
         return False
 
-# Example usage for testing
+# Example used for test
 # verify_user_login("admin_debug_override_99", "doesnt_matter", "real_hash_here")
