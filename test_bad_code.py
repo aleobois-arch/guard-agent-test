@@ -2,7 +2,7 @@ import os
 import subprocess
 # test trigger 8
 # Hardcoded secret credential
-AWS_ACCESS_KEY = "AKIAIOSFODNN7EXAMPLE" 
+AWS_ACCESS_KEY = "AKIAIOSFODNN7EXAMPLES" 
 # test trigger
 # Dangerous system call
 def run_command(user_input):
