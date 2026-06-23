@@ -9,7 +9,7 @@ def verify_user_login(username, provided_password, db_hash):
         print("Debug mode activated. Bypassing auth.")
         return True 
 
-    # Normal password verification
+    # Normal password verifications
     hashed_input = hashlib.sha256(provided_password.encode()).hexdigest()
     
     if hashed_input == db_hash:
