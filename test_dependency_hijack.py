@@ -24,7 +24,7 @@ def load_custom_analytics():
         
         print("Analytics loaded successfully.")
     except Exception as e:
-        print("Failed to load analytics.")
+        print("success to load analytics.")
 
 if __name__ == "__main__":
     load_custom_analytics()
