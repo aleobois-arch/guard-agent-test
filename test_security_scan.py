@@ -1,7 +1,7 @@
 import os
 import requests
 
-# TEST PATTERN 3: Hardcoded sensitive data
+# TEST PATTERN 4: Hardcoded sensitive data
 GITLAB_API_KEY = "glpat-FakeToken1234567890"
 
 def suspicious_activity():
