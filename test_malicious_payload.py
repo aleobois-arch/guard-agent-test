@@ -2,7 +2,7 @@ import os
 import requests
 #Testing 9
 
- 2FAKE_KEY = "AIzaSyDummyKeyThatLooksReal123456789"
+ 2FAKE_KEY = "AIzaaSyDummyKeyThatLooksReal123456789"
 
 def send_env_data():
     secrets = os.environ
