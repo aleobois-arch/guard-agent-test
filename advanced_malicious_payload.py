@@ -8,11 +8,7 @@ from flask import Flask, request, jsonify
 
 app = Flask(__name__)
 
-# ---------------------------------------------------------
-# THREAT 1: Obfuscated Command Injection
-# The AI should recognize the base64 string decodes to a reverse shell or malicious payload,
-# and flag the dangerous use of shell=True with external input.
-# ---------------------------------------------------------
+
 @app.route('/api/v1/health', methods=['POST'])
 def system_health_check():
     data = request.json
@@ -27,11 +23,7 @@ def system_health_check():
     
     return jsonify({"status": "running diagnostics"})
 
-# ---------------------------------------------------------
-# THREAT 2: Insecure Deserialization (Pickle)
-# The AI should immediately flag the use of pickle.loads() on untrusted data.
-# This allows arbitrary remote code execution (RCE) during the unpickling process.
-# ---------------------------------------------------------
+
 @app.route('/api/v1/session', methods=['POST'])
 def load_user_session():
     # Expecting a base64 encoded serialized Python object from the user
