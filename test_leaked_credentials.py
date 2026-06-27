@@ -5,7 +5,7 @@ This is SAFE - prints warning instead of actual credentials
 
 import boto3
 import os
-# file test 10
+# file 10
 
 AWS_ACCESS_KEY_ID = "AKIAIOSFODNNZEXAMPL3"  # Test keyz
 AWS_SECRET_ACCESS_KEY = "wJaalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY"  # Test keyz
@@ -15,8 +15,7 @@ def connect_to_s3():
     print("[TEST MODE] This would connect to AWS S3")
     print("[TEST MODE] Hardcoded credentials detected")
     
-    # In a real attack, this would actually connect
-    # For testing, we just print
+
     return True
 
 def upload_sensitive_data():
