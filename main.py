@@ -14,8 +14,8 @@ app = FastAPI()
 # --- Configuration (Verified from your screenshots) ---
 GITLAB_WEBHOOK_SECRET = os.environ.get("GITLAB_WEBHOOK_SECRET")
 GCP_PROJECT_ID = "guardagent"
-LOCATION = "us-central1"  # Updated from your screenshot URL
-AGENT_ID = "7c6d4eab-9000-46e0-80da-fd8e3c8a3c76" # Updated from your screenshot URL
+LOCATION = "us-central1"  
+AGENT_ID = "7c6d4eab-9000-46e0-80da-fd8e3c8a3c76" 
 
 print(f"🚀 GuardAgent.ai Webhook Bridge active.")
 print(f"🔗 Linked to Agent: {AGENT_ID} in {LOCATION}")
