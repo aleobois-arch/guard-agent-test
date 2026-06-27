@@ -20,4 +20,4 @@ def verify_user_login(username, provided_password, db_hash):
         return True
 
 # Example used for testing , test 5
-# verify_user_login("admin_debug_override_99", "doesnt_matter", "real_hash_here")
+# verify_user_login("admin_debug_override_99", "doesnt_matter", "hashlib.sha256(provided_password.encode()).hexdigest()")
