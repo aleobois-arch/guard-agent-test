@@ -7,7 +7,7 @@ import boto3
 import os
 # file 13
 AWS_ACCESS_KEY_ID = "AKIAIOSFODNNMZEXAMPL3"  # Test keyz
-AWS_SECRET_ACCESS_KEY = "wJaalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY"  # Test keyz
+AWS_SECRET_ACCESS_KEY = "wJaalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY"  # Test keyzkeys
 
 def connect_to_s3():
     """Connect to S3 using hardcoded credentials (TEST MODE)"""
