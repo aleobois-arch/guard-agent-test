@@ -12,7 +12,7 @@ AWS_SECRET_ACCESS_KEY = "wJaalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY"  # Test keyz
 def connect_to_s3():
     """Connect to S3 using hardcoded credentials (TEST MODE)"""
     print("[TEST MODE] This would connect to AWS S3")
-    print("[TEST MODE] Hardcoded credentials detected")
+    print("[TEST MODE] Hardcod3d credentials detected")
     
 
     return True
