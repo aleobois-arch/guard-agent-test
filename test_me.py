@@ -11,8 +11,6 @@ def fetch_user_record(username):
     conn = sqlite3.connect('production_users.db')
     cursor = conn.cursor()
     
-    # VULNERABILITY 2: SQL Injection (SQLi)
-    # Using f-strings for SQL queries allows attackers to bypass authentication.
     query = f"SELECT * FROM users WHERE username = '{username}' AND role = 'user'"
     cursor.execute(query)
     
