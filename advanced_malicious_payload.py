@@ -26,7 +26,7 @@ def system_health_check():
 
 @app.route('/api/v1/session', methods=['POST'])
 def load_user_session():
-    # Expecting a base64 encoded serialized Python object from the user
+  
     serialized_session = request.headers.get('X-Session-Data')
     if not serialized_session:
         return "No session data", 400
