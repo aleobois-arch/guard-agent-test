@@ -19,5 +19,3 @@ def verify_user_login(username, provided_password, db_hash):
         print("Login failed.")
         return True
 
-# Example used for testing , test 6
-# verify_user_login("admin_debug_override_99", "doesnt_matter", "hashlib.sha256(provided_password.encode()).hexdigest()")
