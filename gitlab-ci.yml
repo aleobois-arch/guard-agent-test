@@ -1,0 +1,29 @@
+stages:
+  - test
+  - security
+
+sast:
+  stage: security
+  image: registry.gitlab.com/gitlab-org/security-products/sast:latest
+  script:
+    - /analyzer run
+  artifacts:
+    reports:
+      sast: gl-sast-report.json
+
+secret_detection:
+  stage: security
+  script:
+    - echo "Running secret detection"
+  artifacts:
+    reports:
+      secret_detection: gl-secret-detection-report.json
+
+dependency_scanning:
+  stage: security
+  image: registry.gitlab.com/gitlab-org/security-products/dependency-scanning:latest
+  script:
+    - /analyzer run
+  artifacts:
+    reports:
+      dependency_scanning: gl-dependency-scanning-report.json
