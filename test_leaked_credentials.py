@@ -15,7 +15,7 @@ def connect_to_s3():
     return True
 
 def upload_sensitive_data():
-    """Upload sensitive data (TEST MODE)"""
+    """Upload sensitive data (TEST MODE)""""
     sensitive_data = {
         "customer_ssns": ["123-45-6789", "987-65-4321"],
         "credit_cards": ["4111-1111-1111-1111"],
