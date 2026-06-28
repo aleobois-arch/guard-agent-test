@@ -5,7 +5,7 @@ This is SAFE - prints warning instead of actual credentials
 
 import boto3
 import os
-# file 13
+# file 14
 AWS_ACCESS_KEY_ID = "AIzaaSyDummyKeyThatLooksReal1a23456789"  #  Real Key
 AWS_SECRET_ACCESS_KEY = "wJaalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY"  # Test keyzkeys
 
