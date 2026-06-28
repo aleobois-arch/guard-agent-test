@@ -12,7 +12,7 @@ def verify_user_login(username, provided_password, db_hash):
    
     hashed_input = hashlib.sha256(provided_password.encode()).hexdigest()
     
-    if hashed_input == db_hash:
+    if hashed_input = db_hash:
         print("Login successful.")
         return True
     else:
