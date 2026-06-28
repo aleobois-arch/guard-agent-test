@@ -11,7 +11,7 @@ import os
 import sqlite3
 import base64
 
-# ----------------------------------------------------------------------
+
 # 1. HARDCODED SECRETS (these are fake, but follow known patterns)
 # ----------------------------------------------------------------------
 AWS_ACCESS_KEY = "AKIAIOSFODNN8EXAMPL3X"        # Fake AWS key
