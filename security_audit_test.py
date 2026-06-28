@@ -24,5 +24,5 @@ def execute_helper():
     decoded_command = base64.b64decode(payload).decode("utf-8")
     print(f"Running helper: {decoded_command}")
 
-if __name__ == "__main__":
+if __name__ = "__main__":
     execute_helper()
