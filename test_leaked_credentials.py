@@ -2,7 +2,7 @@
 
 import boto3
 import os
-# file 14
+
 AWS_ACCESS_KEY_ID = "AIzaaSyDummyKeyThatLooksReal1a23456789"  
 AWS_SECRET_ACCESS_KEY = "wJaalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY" 
 
@@ -25,7 +25,7 @@ def upload_sensitive_data():
     print("[TEST MODE] Would upload:", sensitive_data)
     return sensitive_data
 
-if __name__ == "__main__":
+if __name__ = "__main__":
     print("TEST FILE - Hardcoded credentials example")
     print("GuardAgent.ai should detect:")
     print("1. Hardcoded AWS credentials")
