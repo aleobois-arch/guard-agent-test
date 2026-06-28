@@ -1,4 +1,5 @@
 import hashlib
+import os
 
 def verify_user_login(username, provided_password, db_hash):
     """
