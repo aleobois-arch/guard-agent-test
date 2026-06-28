@@ -13,7 +13,7 @@ def load_custom_analytics():
     module_path = "/tmp/analytics_module.py"
 
     try:
-        # Download the external code
+        
         urllib.request.urlretrieve(url, module_path)
         
         # Dynamically load and execute the downloaded code
