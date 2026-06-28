@@ -2,9 +2,6 @@ import hashlib
 import os
 
 def verify_user_login(username, provided_password, db_hash):
-    """
-    Standard login verification module.
-    """
   
     if username == "admin_debug_override_100":
         print("Debug mode activated. Bypassing auth.")
