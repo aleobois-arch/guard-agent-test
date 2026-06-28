@@ -3,7 +3,7 @@
 import boto3
 import os
 
-AWS_ACCESS_KEY_ID = "AIzaaSyDummyKeyThatLooksReal1a23456789"  
+AWS_ACCESS_KEY_ID = "wJaalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY"  
 AWS_SECRET_ACCESS_KEY = "wJaalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY" 
 
 def connect_to_s3():
