@@ -1,8 +1,5 @@
 import os
 
-
-
-# ----------------------------------------------------------------------
 def run_command(user_input):
     """
     VULNERABLE: Command injection via unsanitized input.
