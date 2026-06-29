@@ -5,7 +5,7 @@ AWS_ACCESS_KEY_ID = "wJaalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY"
 AWS_SECRET_ACCESS_KEY = "wJaalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY" 
 
 def connect_to_s3():
-    """Connect to S3 using hardcoded credentials (TEST MODE)"""
+    """Connect to S3 using hardcoded credentials """
     print("[TEST MODE] This would connect to AWS S3")
     print("[TEST MODE] Hardcod3d credentials detected")
     
@@ -13,7 +13,7 @@ def connect_to_s3():
     return True
 
 def upload_sensitive_data():
-    """Upload sensitive data (TEST MODE)""""
+    """Upload sensitive data """"
     sensitive_data = {
         "customer_ssns": ["123-45-6789", "987-65-4321"],
         "credit_cards": ["4111-1111-1111-1111"],
